@@ -1,0 +1,12 @@
+{
+  "profile": "QWENCODE_NATIVE_AUTHOR_TRANSFER",
+  "backend": "qwencode-native",
+  "backend_locked": true,
+  "qwen_code_native_model_fallbacks": true,
+  "global_quota_circuit_breaker": false,
+  "transient_rate_cooldown_seconds": 0,
+  "no_orchestrator_role_takeover": true,
+  "author_identity_gate_required": true,
+  "parallel_subagents": true,
+  "_parallel_subagents_note": "Habilita CALL_SUBAGENTS_PARALLEL para pares de estagios comprovadamente independentes (DNA+NORMALIZER, AUTHORSHIP+FIDELITY). O paralelismo e consultivo: executar em serie continua correto. Coloque false para voltar ao comportamento serial da v9.1."
+}
